@@ -1,0 +1,164 @@
+# Personal candidate profile used by the zero-LLM deterministic scorer.
+# Edit this freely to match your CV, coursework, and projects.
+
+default_allowed_levels:
+  - intern
+  - thesis
+  - student
+
+# Toggleable via Discord `/filters` or `/set-level`
+helsinki_require_english_friendly: true
+
+target_locations:
+  helsinki:
+    display_name: "Helsinki / Capital Region"
+    weight: 15
+    aliases:
+      - helsinki
+      - espoo
+      - vantaa
+      - otaniemi
+      - pääkaupunkiseutu
+      - capital region
+      - finland
+      - suomi
+      - remote finland
+      - remote eu
+  hcmc:
+    display_name: "Ho Chi Minh City"
+    weight: 15
+    aliases:
+      - ho chi minh
+      - hcmc
+      - hcm
+      - saigon
+      - thành phố hồ chí minh
+      - tp.hcm
+      - tphcm
+      - tp hcm
+  hanoi:
+    display_name: "Hanoi"
+    weight: 15
+    aliases:
+      - hanoi
+      - hà nội
+      - ha noi
+      - hn
+
+tracks:
+  cybersecurity:
+    display_name: "Cybersecurity"
+    base_weight: 25
+    core_skills:
+      - python
+      - linux
+      - networking
+      - tcp/ip
+      - wireshark
+      - burp suite
+      - nmap
+      - owasp
+      - siem
+      - splunk
+      - sentinel
+      - vulnerability
+      - penetration testing
+      - pentest
+      - appsec
+      - devsecops
+      - cloud security
+      - iam
+      - incident response
+      - threat intelligence
+      - soc
+      - cryptography
+      - reverse engineering
+      - malware
+      - docker
+      - kubernetes
+      - git
+    bonus_skills:
+      - rust
+      - go
+      - c++
+      - c
+      - aws
+      - azure
+      - gcp
+      - terraform
+      - ctf
+      - iso 27001
+      - nis2
+      - gdpr
+      - zero trust
+      - edr
+      - xdr
+
+  mechanical:
+    display_name: "Mechanical Engineering"
+    base_weight: 25
+    core_skills:
+      - solidworks
+      - catia
+      - siemens nx
+      - autocad
+      - creo
+      - inventor
+      - fusion 360
+      - cad
+      - cam
+      - fea
+      - fem
+      - cfd
+      - ansys
+      - comsol
+      - abaqus
+      - matlab
+      - simulink
+      - mechanical design
+      - mechatronics
+      - thermodynamics
+      - fluid mechanics
+      - materials
+      - manufacturing
+      - cnc
+      - 3d printing
+      - prototyping
+      - gd&t
+      - tolerance
+    bonus_skills:
+      - robotics
+      - ros
+      - plc
+      - embedded
+      - python
+      - labview
+      - hvac
+      - propulsion
+      - marine
+      - energy
+      - automotive
+      - aerospace
+      - lean
+      - six sigma
+      - dfm
+      - dfa
+
+# Postings containing these terms in the title are penalized or rejected
+exclude_title_keywords:
+  - senior
+  - staff
+  - principal
+  - director
+  - head of
+  - vp of
+  - lead engineer
+  - manager
+  - 5+ years
+  - 7+ years
+  - 10+ years
+  - vanhempi
+  - johtaja
+  - päällikkö
+  - trưởng phòng
+  - giám đốc

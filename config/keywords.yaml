@@ -1,0 +1,196 @@
+# Multilingual search expansion and classification dictionaries (EN / FI / VI)
+
+tracks:
+  cybersecurity:
+    en:
+      - cybersecurity
+      - cyber security
+      - information security
+      - infosec
+      - security analyst
+      - soc analyst
+      - security engineer
+      - application security
+      - appsec
+      - devsecops
+      - penetration tester
+      - pentest
+      - red team
+      - blue team
+      - threat intelligence
+      - vulnerability management
+      - cloud security
+      - product security
+      - security operations
+      - grc
+    fi:
+      - kyberturvallisuus
+      - tietoturva
+      - tietoturva-asiantuntija
+      - kyberturvallisuusasiantuntija
+      - tietoturva-analyytikko
+      - tietoturvainsinööri
+      - tietoturvaharjoittelija
+    vi:
+      - an ninh mạng
+      - an toàn thông tin
+      - bảo mật thông tin
+      - bảo mật hệ thống
+      - chuyên viên bảo mật
+      - kiểm thử xâm nhập
+      - kỹ sư bảo mật
+      - an toàn mạng
+
+  mechanical:
+    en:
+      - mechanical engineer
+      - mechanical engineering
+      - mechanical design
+      - mechatronics
+      - robotics engineer
+      - product development engineer
+      - r&d engineer
+      - manufacturing engineer
+      - cad engineer
+      - thermal engineer
+      - structural engineer
+      - industrial engineer
+      - automation engineer
+      - hardware engineer
+      - design engineer
+    fi:
+      - konetekniikka
+      - mekaniikkasuunnittelija
+      - mekaniikkainsinööri
+      - koneinsinööri
+      - mekaniikka
+      - tuotekehitysinsinööri
+      - tuotekehitys
+      - mekatroniikka
+      - suunnitteluinsinööri
+      - tuotantoinsinööri
+      - automaatioinsinööri
+      - lvi-suunnittelija
+      - kone- ja tuotantotekniikka
+    vi:
+      - kỹ sư cơ khí
+      - thiết kế cơ khí
+      - cơ điện tử
+      - cơ khí chế tạo
+      - kỹ thuật cơ khí
+      - kỹ sư thiết kế
+      - kỹ sư sản xuất
+      - tự động hóa
+      - kỹ sư tự động hóa
+      - cơ khí động lực
+
+seniority:
+  intern:
+    - intern
+    - internship
+    - trainee
+    - summer trainee
+    - summer job
+    - summer worker
+    - harjoittelija
+    - harjoittelu
+    - kesätyö
+    - kesäharjoittelija
+    - kesätyöntekijä
+    - korkeakouluharjoittelija
+    - thực tập
+    - thực tập sinh
+    - tts
+  thesis:
+    - thesis
+    - master's thesis
+    - masters thesis
+    - diplomityö
+    - diplomityöntekijä
+    - opinnäytetyö
+    - gradu
+    - bsc thesis
+    - msc thesis
+  student:
+    - student
+    - part-time
+    - part time
+    - working student
+    - osa-aikainen
+    - opiskelija
+    - sinh viên
+    - bán thời gian
+  junior:
+    - junior
+    - entry level
+    - entry-level
+    - graduate
+    - new grad
+    - associate
+    - fresher
+    - vastavalmistunut
+    - nuorempi
+  fulltime:
+    - full-time
+    - full time
+    - permanent
+    - vakituinen
+    - kokoaikainen
+    - toàn thời gian
+  senior:
+    - senior
+    - staff
+    - principal
+    - lead
+    - architect
+    - manager
+    - director
+    - head of
+    - vanhempi
+    - johtaja
+    - trưởng nhóm
+    - trưởng phòng
+
+# Rules for detecting whether Finnish is strictly required vs explicitly optional
+finnish_required_phrases:
+  - fluent finnish
+  - fluent in finnish
+  - fluency in finnish
+  - native finnish
+  - finnish is required
+  - finnish language is required
+  - strong finnish
+  - proficiency in finnish
+  - proficient in finnish
+  - english and finnish
+  - finnish and english
+  - english & finnish
+  - finnish & english
+  - both finnish and english
+  - both english and finnish
+  - sujuva suomen kieli
+  - sujuvaa suomen kieltä
+  - sujuva suomen ja englannin
+  - sujuvaa suomen ja englannin
+  - suomen ja englannin kielen
+  - englannin ja suomen kielen
+  - erinomainen suomen kieli
+  - erinomaista suomen kieltä
+  - hyvä suomen kielen taito
+  - hyvää suomen kielen taitoa
+  - edellytämme suomen kielen
+  - vaadimme suomen kielen
+  - työkieli on suomi
+  - työkielenä suomi
+
+# Only phrases that explicitly signal Finnish is NOT required
+english_friendly_phrases:
+  - working language is english
+  - finnish is a plus
+  - finnish is an advantage
+  - finnish is not required
+  - no finnish required
+  - finnish not required
+  - suomen kieli katsotaan eduksi
+  - työkieli on englanti
+  - työkielenä englanti

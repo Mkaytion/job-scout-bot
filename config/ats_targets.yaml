@@ -1,0 +1,57 @@
+# Verified live public ATS boards for Helsinki/Finland & HCMC/Hanoi
+# across Cybersecurity & Mechanical/Hardware Engineering.
+
+greenhouse:
+  - slug: cloudflare
+    label: Cloudflare
+  - slug: wolt
+    label: Wolt
+  - slug: smartlyio
+    label: Smartly.io
+  - slug: oura
+    label: Oura
+
+lever:
+  - slug: iqm
+    label: IQM Quantum Computers
+
+ashby:
+  - slug: hoxhunt
+    label: Hoxhunt
+  - slug: iceye
+    label: ICEYE
+  - slug: supercell
+    label: Supercell
+  - slug: linear
+    label: Linear
+  - slug: lovable
+    label: Lovable
+
+smartrecruiters:
+  - slug: BoschGroup
+    label: Bosch
+  - slug: Konecranes
+    label: Konecranes
+  - slug: Grab
+    label: Grab
+
+teamtailor:
+  - slug: futurice
+    label: Futurice
+    rss_url: https://careers.futurice.com/jobs.rss
+  - slug: kempower
+    label: Kempower
+    rss_url: https://careers.kempower.com/jobs.rss
+  - slug: swappie
+    label: Swappie
+    rss_url: https://careers.swappie.com/jobs.rss
+
+workday:
+  - tenant: kone
+    wd: wd3
+    site: Careers
+    label: KONE
+  - tenant: abb
+    wd: wd3
+    site: External_Career_Page
+    label: ABB
